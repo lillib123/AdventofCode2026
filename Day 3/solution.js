@@ -19,9 +19,7 @@ const points = [];
 rows.forEach((row, y) => row.forEach(x => points.push([x, y])));
 
 const squares = new Set();
-//part 1
 let part1 = 0;
-//part 2
 let part2 = 0;
 
 for (let i = 0; i < points.length; i++) {
