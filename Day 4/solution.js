@@ -5,12 +5,16 @@ const filePath = path.join(__dirname, 'data.txt');
 const data = fs.readFileSync(filePath, 'utf8');
 const lines = data.split(/\r?\n/);
 
-let total = 0;
+let part1Total = 0;
 lines.forEach(line => {
-  total+=getShortestRepeatingSubstring(line.trim());
+  part1Total+=getShortestRepeatingSubstring(line.trim());
 });
 
-console.log("Part 1: ",total);
+const singleLine = lines.join('');
+const part2Total = getShortestRepeatingSubstring(singleLine);
+
+console.log("Part 1: ",part1Total);
+console.log("Part 2: ",part2Total);
 
 function getShortestRepeatingSubstring(str) {
   const lineLength = str.length;
